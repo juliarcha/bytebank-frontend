@@ -1,6 +1,6 @@
 # Tech Challenge: Bytebank
 
-Este projeto implementa o front-end para o **ByteBank**, uma aplicação simulada de internet banking, como parte do Tech Challenge para a Pós-Graduação em Front-End Engineering da FIAP. Nesta primeira versão, a aplicação permite visualizar saldo, extrato, e gerenciar transações financeiras, com as funcionalidades de adicionar, editar, visualizar detalhes e excluir.
+Este projeto implementa o front-end para o **ByteBank**, uma aplicação simulada de internet banking, como parte do Tech Challenge para a pós-graduação em Front-End Engineering da FIAP. Nesta primeira versão, a aplicação permite visualizar saldo, extrato, e gerenciar transações financeiras, com as funcionalidades de adicionar, editar, visualizar detalhes e excluir.
 
 ---
 
@@ -73,9 +73,9 @@ Este projeto implementa o front-end para o **ByteBank**, uma aplicação simulad
 
 ---
 
-## Design System e componentes
+## Design system e componentes
 
-A aplicação segue um Design System para garantir consistência visual, utilizando *tokens* definidos no arquivo `tailwind.config.js` e componentes React reutilizáveis.
+A aplicação segue um design system para garantir consistência visual, utilizando *tokens* definidos no arquivo `tailwind.config.js` e componentes React reutilizáveis.
 
 ### 1. Design tokens
 
